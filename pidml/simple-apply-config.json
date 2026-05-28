@@ -1,0 +1,184 @@
+{
+    "internal-dpl-clock": "",
+    "internal-dpl-aod-reader": {
+        "time-limit": "0",
+        "orbit-offset-enumeration": "0",
+        "orbit-multiplier-enumeration": "0",
+        "start-value-enumeration": "0",
+        "end-value-enumeration": "-1",
+        "step-value-enumeration": "1",
+        "aod-file": "\/home\/mkabus\/tests\/data\/train_399_LHC18g4_AO2D.root"
+    },
+    "internal-dpl-aod-spawner": "",
+    "fdd-converter": "",
+    "collision-converter": {
+        "doNotSwap": "false"
+    },
+    "timestamp-task": {
+        "verbose": "false",
+        "rct-path": "RCT\/Info\/RunInformation",
+        "orbit-reset-path": "CTP\/Calib\/OrbitReset",
+        "ccdb-url": "http:\/\/alice-ccdb.cern.ch",
+        "isRun2MC": "true"
+    },
+    "internal-dpl-aod-index-builder": "",
+    "tof-signal": "",
+    "track-extension": {
+        "processRun2": "true",
+        "processRun3": "false"
+    },
+    "multiplicity-table": {
+        "doVertexZeq": "1",
+        "doDummyZeq": "0",
+        "processRun2": "true",
+        "processRun3": "false"
+    },
+    "tof-event-time": {
+        "param-file": "",
+        "param-sigma": "TOFReso",
+        "ccdb-url": "http:\/\/alice-ccdb.cern.ch",
+        "ccdbPath": "Analysis\/PID\/TOF",
+        "ccdb-timestamp": "-1",
+        "processRun2": "false",
+        "processNoFT0": "true",
+        "processFT0": "false",
+        "processOnlyFT0": "false"
+    },
+    "track-selection": {
+        "isRun3": "false"
+    },
+    "tof-pid-full": {
+        "param-file": "",
+        "param-sigma": "TOFResoParams",
+        "ccdb-url": "http:\/\/alice-ccdb.cern.ch",
+        "ccdbPath": "Analysis\/PID\/TOF",
+        "ccdb-timestamp": "-1",
+        "enableTimeDependentResponse": "false",
+        "pid-el": "-1",
+        "pid-mu": "-1",
+        "pid-pi": "-1",
+        "pid-ka": "-1",
+        "pid-pr": "-1",
+        "pid-de": "-1",
+        "pid-tr": "-1",
+        "pid-he": "-1",
+        "pid-al": "-1",
+        "processWSlice": "true",
+        "processWoSlice": "false"
+    },
+    "tpc-pid-full": {
+        "param-file": "",
+        "ccdb-url": "http:\/\/alice-ccdb.cern.ch",
+        "ccdbPath": "Analysis\/PID\/TPC\/Response",
+        "ccdb-timestamp": "0",
+        "useNetworkCorrection": "false",
+        "autofetchNetworks": "true",
+        "networkPathLocally": "network.onnx",
+        "enableNetworkOptimizations": "true",
+        "networkPathCCDB": "Analysis\/PID\/TPC\/ML",
+        "pid-el": "-1",
+        "pid-mu": "-1",
+        "pid-pi": "-1",
+        "pid-ka": "-1",
+        "pid-pr": "-1",
+        "pid-de": "-1",
+        "pid-tr": "-1",
+        "pid-he": "-1",
+        "pid-al": "-1"
+    },
+    "tof-pid-beta": {
+        "tof-expreso": "80"
+    },
+    "simple-apply-onnx-model": {
+        "detector": 2,
+        "pid": 211,
+        "certainty": 0.5,
+        "ccdb-path": "Users/m/mkabus/PIDML",
+        "ccdb-url": "http://alice-ccdb.cern.ch",
+        "local-path": "/home/mkabus/tests/pidml/test1",
+        "useCCDB": "true",
+        "use-fixed-timestamp": "true",
+        "timestamp": 1524176895000,
+        "processCollisions": "true",
+        "processTracksOnly": "false"
+    },
+    "simple-apply-onnx-interface": {
+        "pT_cuts": {
+            "labels_rows": [
+                "211",
+                "321",
+                "2212",
+                "0211",
+                "0321",
+                "02212"
+            ],
+            "labels_cols": [
+                "TPC",
+                "TPC + TOF",
+                "TPC + TOF + TRD"
+            ],
+            "values": [
+                [
+                    "0.0",
+                    "0.5",
+                    "0.8"
+                ],
+                [
+                    "0.0",
+                    "0.5",
+                    "0.8"
+                ],
+                [
+                    "0.0",
+                    "0.5",
+                    "0.8"
+                ],
+                [
+                    "0.0",
+                    "0.5",
+                    "0.8"
+                ],
+                [
+                    "0.0",
+                    "0.5",
+                    "0.8"
+                ],
+                [
+                    "0.0",
+                    "0.5",
+                    "0.8"
+                ]
+            ]
+        },
+        "pids": {
+            "values": [
+                "211",
+                "321",
+                "2212",
+                "-211",
+                "-321",
+                "-2212"
+            ]
+        },
+        "certainties": {
+            "values": [
+                "0.5",
+                "0.5",
+                "0.5",
+                "0.5",
+                "0.5",
+                "0.5"
+            ]
+        },
+        "autoMode": "true",
+        "ccdb-path": "Users/m/mkabus/PIDML",
+        "ccdb-url": "http://alice-ccdb.cern.ch",
+        "useCCDB": "true",
+        "local-path": "/home/mkabus/tests/pidml/pidint",
+        "use-fixed-timestamp": "true",
+        "timestamp": 1524176895000,
+        "processCollisions": "true",
+        "processTracksOnly": "false"
+    },
+    "internal-dpl-aod-writer": ""
+}
